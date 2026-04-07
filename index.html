@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandhya Biotech – Sustainable Agricultural Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-leaf">🌿</div>
+            <div class="loader-text">Sandhya Biotech</div>
+            <div class="loader-bar">
+                <div class="loader-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <div class="nav-logo">
+                <span class="logo-leaf">🌿</span>
+                <div class="logo-text">
+                    <span class="logo-main">Sandhya</span>
+                    <span class="logo-accent">Biotech</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#certifications" class="nav-link">Quality</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Get a Quote</a>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+         <a href="https://wa.me/919391412584?text=Hello,%20I%20need%20help!" target="_blank" rel="noopener noreferrer">
+        <div class="float"><i class="fab fa-whatsapp my-float"></i></div>
+        <div class="text-center float1"> Need Help? </div>
+    </a>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#about" class="mob-link">About</a>
+            <a href="#products" class="mob-link">Products</a>
+            <a href="#certifications" class="mob-link">Quality</a>
+            <a href="#contact" class="mob-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+            <div class="hero-grain"></div>
+            <!-- Animated leaves -->
+            <div class="floating-leaf fl-1">🍃</div>
+            <div class="floating-leaf fl-2">🌿</div>
+            <div class="floating-leaf fl-3">🍀</div>
+            <div class="floating-leaf fl-4">🌱</div>
+            <div class="floating-leaf fl-5">🍃</div>
+        </div>
+        <div class="hero-content reveal">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Sustainable Agricultural Solutions
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line title-line-1">Where Nature</span>
+                <span class="title-line title-line-2 italic-line">Meets Science</span>
+                <span class="title-line title-line-3">on Your Farm</span>
+            </h1>
+            <p class="hero-desc">Pioneering organic fertilizers and bioinoculants that restore soil health, amplify
+                yields, and sustain the land for generations — backed by science, rooted in nature.</p>
+            <div class="hero-actions">
+                <a href="#products" class="btn-primary">
+                    <span>Explore Products</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#contact" class="btn-ghost">Request Samples</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hstat">
+                    <div class="hstat-num" data-target="10">0</div>
+                    <div class="hstat-plus">+</div>
+                    <div class="hstat-label">Products</div>
+                </div>
+                <div class="hstat-divider"></div>
+                <div class="hstat">
+                    <div class="hstat-num">100%</div>
+                    <div class="hstat-label">Organic</div>
+                </div>
+                <div class="hstat-divider"></div>
+                <div class="hstat">
+                    <div class="hstat-num">FCO</div>
+                    <div class="hstat-label">Compliant</div>
+                </div>
+                <div class="hstat-divider"></div>
+                <div class="hstat">
+                    <div class="hstat-num">Pan</div>
+                    <div class="hstat-extra">India</div>
+                    <div class="hstat-label">Supply</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- MARQUEE STRIP -->
+    <div class="marquee-strip">
+        <div class="marquee-track">
+            <span>🌱 Organic Fertilizers</span>
+            <span>✦</span>
+            <span>🧬 Bioinoculants</span>
+            <span>✦</span>
+            <span>♻️ Vermicompost</span>
+            <span>✦</span>
+            <span>🔥 Biochar</span>
+            <span>✦</span>
+            <span>💧 Liquid Organic</span>
+            <span>✦</span>
+            <span>🌾 FCO Certified</span>
+            <span>✦</span>
+            <span>🌏 Pan-India Supply</span>
+            <span>✦</span>
+            <span>🌱 Organic Fertilizers</span>
+            <span>✦</span>
+            <span>🧬 Bioinoculants</span>
+            <span>✦</span>
+            <span>♻️ Vermicompost</span>
+            <span>✦</span>
+            <span>🔥 Biochar</span>
+            <span>✦</span>
+            <span>💧 Liquid Organic</span>
+            <span>✦</span>
+            <span>🌾 FCO Certified</span>
+            <span>✦</span>
+            <span>🌏 Pan-India Supply</span>
+            <span>✦</span>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-left reveal-left">
+                    <div class="section-tag">Who We Are</div>
+                    <h2 class="section-title">Where Biotechnology<br><em>Meets the Farm</em></h2>
+                    <p class="section-desc">Sandhya Biotech bridges cutting-edge agricultural science with practical,
+                        field-ready solutions. We manufacture and supply a comprehensive range of organic fertilizers
+                        and bioinoculants designed for modern sustainable farming across India.</p>
+                    <div class="about-values">
+                        <div class="val-item reveal-up" style="--d:0.1s">
+                            <div class="val-icon">♻️</div>
+                            <div>
+                                <div class="val-title">Circular Agriculture</div>
+                                <div class="val-desc">Transforming organic waste into powerful soil amendments</div>
+                            </div>
+                        </div>
+                        <div class="val-item reveal-up" style="--d:0.2s">
+                            <div class="val-icon">🧬</div>
+                            <div>
+                                <div class="val-title">Live Microbiology</div>
+                                <div class="val-desc">High CFU counts with proven field efficacy</div>
+                            </div>
+                        </div>
+                        <div class="val-item reveal-up" style="--d:0.3s">
+                            <div class="val-icon">🌾</div>
+                            <div>
+                                <div class="val-title">Crop Versatility</div>
+                                <div class="val-desc">Suited for cereals, pulses, horticulture & plantations</div>
+                            </div>
+                        </div>
+                        <div class="val-item reveal-up" style="--d:0.4s">
+                            <div class="val-icon">🤝</div>
+                            <div>
+                                <div class="val-title">Farmer Support</div>
+                                <div class="val-desc">Agronomist-backed guidance with every supply</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right reveal-right">
+                    <div class="about-card-big">
+                        <div class="acb-glow"></div>
+                        <div class="acb-icon">🌱</div>
+                        <h3>Our Mission</h3>
+                        <p>To make sustainable, scientifically proven organic crop nutrition accessible to every Indian
+                            farmer — from small-scale growers to commercial agribusinesses.</p>
+                        <div class="acb-points">
+                            <div class="acb-point">
+                                <div class="acb-point-dot"></div>
+                                <div><strong>Science-Backed Formulation</strong><br>Lab-tested microbial strains and
+                                    enrichment processes</div>
+                            </div>
+                            <div class="acb-point">
+                                <div class="acb-point-dot"></div>
+                                <div><strong>Soil-First Philosophy</strong><br>Restoring biodiversity and long-term
+                                    fertility</div>
+                            </div>
+                            <div class="acb-point">
+                                <div class="acb-point-dot"></div>
+                                <div><strong>FCO & PGR Compliance</strong><br>All products meet Indian regulatory
+                                    standards</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products section" id="products">
+        <div class="products-bg-pattern"></div>
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Our Portfolio</div>
+                <h2 class="section-title">Complete Organic<br><em>Nutrition Range</em></h2>
+                <p class="section-desc center">From base soil conditioners to targeted microbial inoculants — a
+                    full-spectrum solution for chemical-free, high-yield farming.</p>
+            </div>
+
+            <!-- Product Filter Tabs -->
+            <div class="product-tabs reveal">
+                <button class="ptab active" data-filter="all">All Products</button>
+                <button class="ptab" data-filter="solid">Solid</button>
+                <button class="ptab" data-filter="liquid">Liquid</button>
+                <button class="ptab" data-filter="bio">Bioinoculants</button>
+                <button class="ptab" data-filter="specialty">Specialty</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+
+                <!-- Card 1 -->
+                <div class="pcard reveal-up" style="--d:0.0s" data-cat="solid">
+                    <div class="pcard-glow"></div>
+                    <div class="pcard-header">
+                        <div class="pcard-num">01</div>
+                        <div class="pcard-icon-wrap">
+                            <span class="pcard-icon">🌿</span>
+                        </div>
+                    </div>
+                    <h3 class="pcard-name">Solid Organic<br>Fertilizer</h3>
+                    <p class="pcard-desc">Premium compost and enriched compost formulations from carefully selected
+                        organic matter. Rich in macro and micronutrients with beneficial microflora that activates soil
+                        biology.</p>
+                    <div class="pcard-tags">
+                        <span class="ptag">Compost</span>
+                        <span class="ptag">Enriched Compost</span>
+                        <span class="ptag">Granular</span>
+                    </div>
+                    <ul class="pcard-list">
+                        <li>N : P : K enriched formulation</li>
+                        <li>Improved water-holding capacity</li>
+                        <li>Suitable for all soil types</li>
+                        <li>Available in 25 kg & 50 kg bags</li>
+                    </ul>
+                    <div class="pcard-footer">
+                        <div class="pcard-avail"><span class="avail-dot"></span>Available</div>
+                        <a href="#contact" class="pcard-link">Enquire <svg width="14" height="14" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="pcard reveal-up" style="--d:0.1s" data-cat="solid">
+                    <div class="pcard-glow"></div>
+                    <div class="pcard-header">
+                        <div class="pcard-num">02</div>
+                        <div class="pcard-icon-wrap">
+                            <span class="pcard-icon">🪱</span>
+                        </div>
+                    </div>
+                    <h3 class="pcard-name">Vermicompost</h3>
+                    <p class="pcard-desc">Produced through controlled earthworm processing of organic residues. Delivers
+                        a concentrated blend of plant growth hormones, enzymes, and slow-release nutrients.</p>
+                    <div class="pcard-tags">
+                        <span class="ptag">Earthworm Cast</span>
+                        <span class="ptag">Hormone-Rich</span>
+                        <span class="ptag">Fine Texture</span>
+                    </div>
+                    <ul class="pcard-list">
+                        <li>High humic & fulvic acid content</li>
+                        <li>Suppresses soil-borne pathogens</li>
+                        <li>Ideal for seedling & nursery use</li>
+                        <li>Available in 5 kg & 25 kg packs</li>
+                    </ul>
+                    <div class="pcard-footer">
+                        <div class="pcard-avail"><span class="avail-dot"></span>Available</div>
+                        <a href="#contact" class="pcard-link">Enquire <svg width="14" height="14" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="pcard reveal-up" style="--d:0.2s" data-cat="liquid">
+                    <div class="pcard-glow"></div>
+                    <div class="pcard-header">
+                        <div class="pcard-num">03</div>
+                        <div class="pcard-icon-wrap">
+                            <span class="pcard-icon">💧</span>
+                        </div>
+                    </div>
+                    <h3 class="pcard-name">Liquid Organic<br>Fertilizer</h3>
+                    <p class="pcard-desc">Concentrated liquid from fermented plant and animal biomass. Designed for
+                        foliar spray, drip irrigation, and fertigation for rapid nutrient uptake.</p>
+                    <div class="pcard-tags">
+                        <span class="ptag">Foliar Spray</span>
+                        <span class="ptag">Drip Compatible</span>
+                        <span class="ptag">Fast Uptake</span>
+                    </div>
+                    <ul class="pcard-list">
+                        <li>Stimulates vegetative growth</li>
+                        <li>Enhances flowering & fruiting</li>
+                        <li>Compatible with most agro-chemicals</li>
+                        <li>Available in 1L, 5L, 20L cans</li>
+                    </ul>
+                    <div class="pcard-footer">
+                        <div class="pcard-avail"><span class="avail-dot"></span>Available</div>
+                        <a href="#contact" class="pcard-link">Enquire <svg width="14" height="14" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Card 4 — Specialty Full Width -->
+                <div class="pcard pcard-wide reveal-up" style="--d:0.1s" data-cat="specialty">
+                    <div class="pcard-glow pcard-glow-gold"></div>
+                    <div class="pcard-header">
+                        <div class="pcard-num pcard-num-gold">05</div>
+                        <div class="pcard-icon-wrap pcard-icon-gold">
+                            <span class="pcard-icon">🔥</span>
+                        </div>
+                    </div>
+                    <h3 class="pcard-name">Biochar Enriched Fertilizer</h3>
+                    <p class="pcard-desc">A premium product combining activated biochar with compost and bioinoculants.
+                        Biochar's porous structure serves as a permanent habitat for beneficial microbes, dramatically
+                        improving soil carbon sequestration and nutrient retention.</p>
+                    <div class="pcard-tags">
+                        <span class="ptag">Carbon-Sequestering</span>
+                        <span class="ptag">500+ yr persistence</span>
+                        <span class="ptag">Microbial Habitat</span>
+                    </div>
+                    <ul class="pcard-list pcard-list-two">
+                        <li>Improves CEC (Cation Exchange Capacity)</li>
+                        <li>Reduces nutrient leaching by up to 40%</li>
+                        <li>Ideal for degraded & sandy soils</li>
+                        <li>Long-term soil carbon storage</li>
+                    </ul>
+                    <div class="pcard-footer">
+                        <div class="pcard-avail"><span class="avail-dot"></span>Available</div>
+                        <a href="#contact" class="pcard-link">Enquire <svg width="14" height="14" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Card 5 — Bio Fertilizer Full Width -->
+                <div class="pcard pcard-bio reveal-up" style="--d:0.0s" data-cat="bio">
+                    <div class="pcard-glow pcard-glow-emerald"></div>
+                    <div class="pcard-header">
+                        <div class="pcard-num">04</div>
+                        <div class="pcard-icon-wrap pcard-icon-bio">
+                            <span class="pcard-icon">🧬</span>
+                        </div>
+                    </div>
+                    <h3 class="pcard-name">Bio Fertilizers — <em>Microbial Inoculants</em></h3>
+                    <p class="pcard-desc">A complete range of scientifically developed, high-CFU microbial inoculants.
+                        These live cultures fix atmospheric nitrogen, solubilize locked phosphate, and mobilize
+                        potassium — replacing chemical fertilizers naturally.</p>
+                    <div class="bio-strains">
+                        <div class="bio-strain">
+                            <div class="bio-strain-icon">🌬️</div>
+                            <div class="bio-strain-name">Azotobacter</div>
+                            <div class="bio-strain-sub">Free-living N₂ Fixer</div>
+                        </div>
+                        <div class="bio-strain">
+                            <div class="bio-strain-icon">🌀</div>
+                            <div class="bio-strain-name">Azospirillum</div>
+                            <div class="bio-strain-sub">Associative N₂ Fixer</div>
+                        </div>
+                        <div class="bio-strain">
+                            <div class="bio-strain-icon">⚗️</div>
+                            <div class="bio-strain-name">PSB</div>
+                            <div class="bio-strain-sub">Phosphate Solubilizing Bacteria</div>
+                        </div>
+                        <div class="bio-strain">
+                            <div class="bio-strain-icon">🔑</div>
+                            <div class="bio-strain-name">KMB</div>
+                            <div class="bio-strain-sub">Potash Mobilizing Bacteria</div>
+                        </div>
+                        <div class="bio-strain">
+                            <div class="bio-strain-icon">🫘</div>
+                            <div class="bio-strain-name">Rhizobium</div>
+                            <div class="bio-strain-sub">Symbiotic N₂ Fixer (Legumes)</div>
+                        </div>
+                    </div>
+                    <div class="pcard-tags" style="margin-top:18px">
+                        <span class="ptag">Liquid & Carrier-Based</span>
+                        <span class="ptag">10⁸ CFU/mL guaranteed</span>
+                        <span class="ptag">Shelf-stable 12 months</span>
+                        <span class="ptag">Seed treatment + soil application</span>
+                    </div>
+                    <div class="pcard-footer">
+                        <div class="pcard-avail"><span class="avail-dot"></span>All 5 strains available</div>
+                        <a href="#contact" class="pcard-link">Enquire for pricing <svg width="14" height="14"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why section">
+        <div class="container">
+            <div class="why-grid">
+                <div class="why-left reveal-left">
+                    <div class="section-tag">Why Sandhya Biotech</div>
+                    <h2 class="section-title">Built for the<br><em>Indian Farmer</em></h2>
+                    <p class="section-desc">Every formulation is developed with the unique soil conditions, climate
+                        patterns, and crop varieties of India in mind. We don't just sell products — we provide complete
+                        agronomic solutions.</p>
+                    <a href="#contact" class="btn-primary btn-sm">Talk to Our Agronomist</a>
+                </div>
+                <div class="why-right">
+                    <div class="why-card reveal-up" style="--d:0.0s">
+                        <div class="why-icon">🔬</div>
+                        <div>
+                            <h4>Lab-Verified Quality</h4>
+                            <p>Every batch tested at NABL-accredited laboratories with guaranteed CFU counts and
+                                nutrient analysis certificates.</p>
+                        </div>
+                    </div>
+                    <div class="why-card reveal-up" style="--d:0.1s">
+                        <div class="why-icon">🚚</div>
+                        <div>
+                            <h4>Pan-India Logistics</h4>
+                            <p>Reliable supply chain from Telangana to every state. Bulk orders dispatched within 48
+                                hours of confirmation.</p>
+                        </div>
+                    </div>
+                    <div class="why-card reveal-up" style="--d:0.2s">
+                        <div class="why-icon">📋</div>
+                        <div>
+                            <h4>Full Regulatory Compliance</h4>
+                            <p>FCO-compliant, PGS-certified, and registered with state agriculture departments for
+                                dealer eligibility.</p>
+                        </div>
+                    </div>
+                    <div class="why-card reveal-up" style="--d:0.3s">
+                        <div class="why-icon">💰</div>
+                        <div>
+                            <h4>Dealer-Friendly Margins</h4>
+                            <p>Competitive pricing structure with attractive dealer margins and co-marketing support for
+                                active distributors.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="certs section" id="certifications">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">Quality & Compliance</div>
+                <h2 class="section-title">Certified for<br><em>Excellence</em></h2>
+                <p class="section-desc center">Every Sandhya Biotech product meets India's Fertilizer Control Order
+                    (FCO) and state agriculture department guidelines.</p>
+            </div>
+            <div class="certs-grid">
+                <div class="cert-card reveal-up" style="--d:0.0s">
+                    <div class="cert-ring">
+                        <span class="cert-emoji">📜</span>
+                    </div>
+                    <h4>FCO Compliant</h4>
+                    <p>All products meet Fertilizer Control Order specifications for nutrient content and microbial
+                        counts</p>
+                </div>
+                <div class="cert-card reveal-up" style="--d:0.1s">
+                    <div class="cert-ring">
+                        <span class="cert-emoji">🌱</span>
+                    </div>
+                    <h4>PGS Organic</h4>
+                    <p>Participatory Guarantee System certification for organic input authenticity</p>
+                </div>
+                <div class="cert-card reveal-up" style="--d:0.2s">
+                    <div class="cert-ring">
+                        <span class="cert-emoji">🔬</span>
+                    </div>
+                    <h4>Lab Tested</h4>
+                    <p>NABL accredited lab analysis for every production batch — guaranteed CFU counts</p>
+                </div>
+                <div class="cert-card reveal-up" style="--d:0.3s">
+                    <div class="cert-ring">
+                        <span class="cert-emoji">♻️</span>
+                    </div>
+                    <h4>Eco-Certified</h4>
+                    <p>Zero chemical additives; environmentally safe for soil, water, and beneficial fauna</p>
+                </div>
+                <div class="cert-card reveal-up" style="--d:0.4s">
+                    <div class="cert-ring">
+                        <span class="cert-emoji">🏭</span>
+                    </div>
+                    <h4>GMP Facility</h4>
+                    <p>Good Manufacturing Practices with full traceability from raw material to dispatch</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS / PROCESS -->
+    <section class="process section">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-tag">How It Works</div>
+                <h2 class="section-title">From Enquiry to<br><em>Your Fields</em></h2>
+            </div>
+            <div class="process-steps">
+                <div class="process-step reveal-up" style="--d:0.0s">
+                    <div class="step-num">01</div>
+                    <div class="step-icon">📞</div>
+                    <h4>Contact Us</h4>
+                    <p>Reach out via WhatsApp, email, or our enquiry form. Tell us your crop, soil type, and
+                        requirements.</p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step reveal-up" style="--d:0.15s">
+                    <div class="step-num">02</div>
+                    <div class="step-icon">🧪</div>
+                    <h4>Get Recommendations</h4>
+                    <p>Our agronomists analyze your needs and recommend the right combination of products for your farm.
+                    </p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step reveal-up" style="--d:0.3s">
+                    <div class="step-num">03</div>
+                    <div class="step-icon">📦</div>
+                    <h4>Place Order</h4>
+                    <p>Confirm your order with flexible payment terms. Bulk orders and dealership tie-ups welcome.</p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step reveal-up" style="--d:0.45s">
+                    <div class="step-num">04</div>
+                    <div class="step-icon">🚜</div>
+                    <h4>Delivered Fresh</h4>
+                    <p>Products dispatched with quality certificates within 48 hours. Pan-India delivery guaranteed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+   <section class="contact section" id="contact">
+  <div class="contact-bg"></div>
+
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-left reveal-left">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title contact-title">
+          Partner<br><em>With Us</em>
+        </h2>
+
+        <p class="section-desc contact-desc">
+          Whether you're a dealer, distributor, farmer group, or agri-input company — 
+          we welcome enquiries for supply partnerships, product trials, and bulk orders across India.
+        </p>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="contact-right reveal-right">
+        <div class="contact-form-card">
+
+          <div class="form-header">
+            <h3>Send an Enquiry</h3>
+            <p>We respond within 24 business hours</p>
+          </div>
+
+          <!-- ✅ WORKING FORM + STYLING -->
+          <form 
+            class="contact-form" 
+            id="contactForm"
+            method="POST" 
+            action="https://formspree.io/f/xpqoblzr"
+          >
+
+            <!-- ROW -->
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" name="firstName" required>
+              </div>
+
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" name="lastName">
+              </div>
+            </div>
+
+            <!-- EMAIL -->
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" name="email" placeholder="your@email.com" required>
+            </div>
+
+            <!-- PHONE -->
+            <div class="form-group">
+              <label>Phone / WhatsApp</label>
+              <input type="tel" name="phone" placeholder="+91 XXXXX XXXXX">
+            </div>
+
+            <!-- SELECT -->
+            <div class="form-group">
+              <label>Product Interest</label>
+              <div class="select-wrap">
+                <select name="product">
+                  <option value="">Select a product...</option>
+                  <option>Solid Organic Fertilizer (Compost)</option>
+                  <option>Vermicompost</option>
+                  <option>Liquid Organic Fertilizer</option>
+                  <option>Bio Fertilizers – Azotobacter</option>
+                  <option>Bio Fertilizers – Azospirillum</option>
+                  <option>Bio Fertilizers – PSB</option>
+                  <option>Bio Fertilizers – KMB</option>
+                  <option>Bio Fertilizers – Rhizobium</option>
+                  <option>Biochar Enriched Fertilizer</option>
+                  <option>Full Range / Dealership</option>
+                </select>
+
+                <svg class="select-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </div>
+            </div>
+
+            <!-- MESSAGE -->
+            <div class="form-group">
+              <label>Message</label>
+              <textarea 
+                name="message" 
+                rows="3"
+                placeholder="Tell us about your requirements, quantity needed, location..."
+              ></textarea>
+            </div>
+
+            <!-- BUTTON -->
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span class="submit-text">Submit Enquiry</span>
+              <span class="submit-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/>
+                </svg>
+              </span>
+            </button>
+
+            <!-- SUCCESS MESSAGE -->
+            <div class="form-success" id="formSuccess">
+              ✅ Your enquiry has been sent! We'll get back within 24 hours.
+            </div>
+
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-leaf">🌿</span>
+                        <div class="logo-text">
+                            <span class="logo-main">Sandhya</span>
+                            <span class="logo-accent">Biotech</span>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">Sustainable Agricultural Solutions<br>From the Heart of Telangana</p>
+                </div>
+                <div class="footer-links-group">
+                    <h5>Products</h5>
+                    <a href="#products">Solid Organic Fertilizer</a>
+                    <a href="#products">Vermicompost</a>
+                    <a href="#products">Liquid Organic Fertilizer</a>
+                    <a href="#products">Bio Fertilizers</a>
+                    <a href="#products">Biochar Fertilizer</a>
+                </div>
+                <div class="footer-links-group">
+                    <h5>Company</h5>
+                    <a href="#about">About Us</a>
+                    <a href="#certifications">Certifications</a>
+                    <a href="#contact">Dealership</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links-group">
+                    <h5>Contact</h5>
+                    <span>📍 Jangoan, Telangana</span>
+                    <span>📧 info@sandhyabiotech.in</span>
+                    <span>📱 +91 93914 12584</span>
+                    <span>🌐 www.sandhyabiotech.in</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <span>© 2025 Sandhya Biotech. All rights reserved.</span>
+                <span>Made with 🌱 for Indian Farmers</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20">
+            <path d="M18 15l-6-6-6 6" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
